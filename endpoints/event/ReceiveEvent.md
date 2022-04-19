@@ -4,7 +4,7 @@ Receive and validates an event executing a contract.
 
 **Base Url** : `http://your-app-base-url.com`
 
-**Endpoint** : `/event`
+**Endpoint** : `/event/received`
 
 **Method** : `POST`
 
@@ -14,20 +14,12 @@ Receive and validates an event executing a contract.
 
 ## Request
 
-**type: query**
+**type: url query params**
 
 ```json
 {
   "access-key": "token",
   "event-identifier": "some_event"
-}
-```
-
-**type: body**
-
-```json
-{
-  "anyJsonKey": "someValue"
 }
 ```
 
