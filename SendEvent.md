@@ -1,10 +1,10 @@
-# Receive Event
+# Send Event
 
-Receive and validates an event executing a contract.
+Send an event executing n contracts if validations are passed.
 
 **Base Url** : `http://your-app-base-url.com`
 
-**Endpoint** : `/event/received`
+**Endpoint** : `/event/send`
 
 **Method** : `POST`
 
