@@ -15,4 +15,4 @@
 
 ### Event
 
-- [[ReceiveEvent]]
+- [[SendEvent]]
