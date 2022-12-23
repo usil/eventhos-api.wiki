@@ -1,4 +1,4 @@
-# Using it with ActiveMQ
+# ActiveMQ
 
 This repository has everything ready to use activemq or any queue manager. For this you will need to run the `docker-compose-queue.yml` file with `docker-compose -f docker-compose-queue.yml up --build -d eventhos-api`.
 
