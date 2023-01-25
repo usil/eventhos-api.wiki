@@ -2,6 +2,11 @@
 
 - [[Home]]
 
+## Configurations
+
+- [[Developer Config|for-developers]]
+- [[Queue Config|queue-usage]]
+
 ## Usage
 
 - [[Usage]]
@@ -10,12 +15,12 @@
 
 ### Management
 
-- [[CreateSystem]]
-- [[GetReceivedEvents]]
+- [[Create System|CreateSystem]]
+- [[Get Received Events|GetReceivedEvents]]
 
 ### Event
 
-- [[SendEvent]]
+- [[Send Event|SendEvent]]
 
 ### Oauth2
 
@@ -24,6 +29,10 @@
 ## Queue Manager
 
 - [[ActiveMQ]]
+
+## Mail notifications
+
+- [[smtp-config]]
 
 ## Ports
 
