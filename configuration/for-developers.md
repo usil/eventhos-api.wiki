@@ -65,3 +65,7 @@ QUEUE_PASSWORD = secret
 QUEUE_DESTINATION = eventhos
 QUEUE_HEART_BEAT = 0,0
 ```
+
+**LOG_LEVEL**
+
+level (string, case insensitive) - the minimum log level that this category will send to the appenders. For example, if set to ‘error’ then the appenders will only receive log events of level ‘error’, ‘fatal’, ‘mark’ - log events of ‘info’, ‘warn’, ‘debug’, or ‘trace’ will be ignored.
