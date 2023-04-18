@@ -20,7 +20,7 @@ To perform the request, are required url params, headers and a body
 
 | name | type | sample value | description |
 | :-- | :-- | :-- | :-- |
-| event-identifier | url query param. Params section in postman | new-bomb-k736k3hiW7 | The unique event id generated at the event creation by the eventhos admin|
+| event-identifier | [url query param](https://en.wikipedia.org/wiki/Query_string) | new-bomb-k736k3hiW7 | The unique event id generated at the event creation by the eventhos admin|
 | access-key | http header | **** | An access token related to the client|
 
 **Body**
@@ -37,6 +37,8 @@ Any valid json
 
 ## Response
 
+This is a fast response because, the server launch the processing in the background (async) and instantly give us a success response. Error in this layer should be rare. After the processing you could check the status in the [Events Log UI](https://github.com/usil/eventhos-web/wiki/ViewEventsLogsGuide)
+
 ```json
 {
   "code": 200000,
@@ -46,17 +48,16 @@ Any valid json
 
 **Response Fields Description**
 
-| key     | value                        | description    |
-| ------- | ---------------------------- | -------------- |
-| code    | 200001                       | result code    |
-| message | Token generated for client 1 | result message |
+| key | sample value | description    |
+| :--- | :-- | :-- |
+| code    | 200000 | code related to the received event  |
+| message | success | string as message related to the code |
 
 **Response codes**
 
-- If response is success, http **status** will be **201** and **code** in body will be **200001**
-
 | code   | description                                                |
-| ------ | ---------------------------------------------------------- |
+| :------ | :---------------------------------------------------------- |
+| 20000  | event was received successfully                             |
 | 500000 | Not categorized error                                      |
 | 400020 | Event Id is not a number or event Contract is not an array |
 | 400011 | Client can not generate short live token                   |
