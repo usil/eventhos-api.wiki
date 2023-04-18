@@ -1,6 +1,6 @@
 # Send Event
 
-Send an event executing n contracts if validations are passed.
+Allow the clients to send a json as event that will trigger actions on other systems
 
 **Base Url** : `http://your-app-base-url.com`
 
@@ -8,28 +8,32 @@ Send an event executing n contracts if validations are passed.
 
 **Method** : `POST`
 
-**Auth required** : No
+**Auth required** : Yes
 
 **Permissions required** : none
 
 ## Request
 
-**type: url query params**
-
-```json
-{
-  "access-key": "token",
-  "event-identifier": "some_event"
-}
-```
+To perform the request, are required url params, headers and a body
 
 **Request Fields Description**
 
-| key              | value      | description                                               |
-| ---------------- | ---------- | --------------------------------------------------------- |
-| access-key       | token      | Send client_credentials for a client password for an user |
-| event-identifier | some_event | The client id                                             |
-| anyJsonKey       | secret     | You can send any body that you want                       |
+| name | type | sample value | description |
+| :-- | :-- | :-- | :-- |
+| event-identifier | url query param. Params section in postman | new-bomb-k736k3hiW7 | The unique event id generated at the event creation by the eventhos admin|
+| access-key | http header | **** | An access token related to the client|
+
+**Body**
+
+Any valid json
+
+```json
+{
+  "id": 123,
+  "jokeQuestion": "Why do submarines all run Linux?"
+  "JokeAnswer": "Because, you can’t open Windows under water."
+}
+```
 
 ## Response
 
