@@ -15,7 +15,11 @@
 
 ### Management
 
-- [[Create System|CreateSystem]]
+#### Create System
+
+- [[Rest API |CreateSystem]]
+- [[Technical |CreateSystemTechnical]]
+
 
 #### Get received events
 
