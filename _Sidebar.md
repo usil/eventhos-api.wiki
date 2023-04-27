@@ -18,11 +18,12 @@
 - [[Create System|CreateSystem]]
 
 #### Get received events
+
 - [[Rest API |GetReceivedEvents]]
 
 ### Event
 
-- [[Send Event|SendEvent]]
+- [[Send Event|Send-Event]]
 
 ### Oauth2
 
