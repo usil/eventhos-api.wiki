@@ -20,6 +20,7 @@
 #### Get received events
 
 - [[Rest API |GetReceivedEvents]]
+- [[Technical |GetReceivedEventsTechnical]]
 
 ### Event
 

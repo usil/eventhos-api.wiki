@@ -1,4 +1,4 @@
-# Gets The Received Events
+# Gets The Received Events - Rest API
 
 Gets the received events paginated
 
