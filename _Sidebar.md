@@ -16,7 +16,9 @@
 ### Management
 
 - [[Create System|CreateSystem]]
-- [[Get Received Events|GetReceivedEvents]]
+
+#### Get received events
+- [[Rest API |GetReceivedEvents]]
 
 ### Event
 
