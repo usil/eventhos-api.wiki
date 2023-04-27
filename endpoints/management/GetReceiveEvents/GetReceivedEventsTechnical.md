@@ -1,4 +1,4 @@
-# Gets The Received Events - Technial
+# Gets The Received Events - Technical
 
 ## Data model
 
