@@ -3,8 +3,7 @@
 ## Data model
 
 
-![image](https://user-images.githubusercontent.com/66818290/234958996-72ea73c0-7f00-49fd-aa3f-4210c7dfc2cf.png)
-
+![image](https://user-images.githubusercontent.com/66818290/235246034-5ddb7488-fca3-48cc-8854-7d826a8a458e.png)
 
 
 
@@ -14,6 +13,6 @@
 
 | redactor     | last updated |
 | :----------- | ------------ |
-| Diego Ramos | 27 April 2023  |
+| Diego Ramos | 28 April 2023  |
 
 
