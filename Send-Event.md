@@ -16,11 +16,16 @@ Allow the clients to send a json as event that will trigger actions on other sys
 
 To perform the request, are required url params, headers and a body
 
-**Request Fields Description**
+**url query params**
 
 | name | type | sample value | description |
 | :-- | :-- | :-- | :-- |
 | event-identifier | [url query param](https://en.wikipedia.org/wiki/Query_string) | new-bomb-k736k3hiW7 | The unique event id generated at the event creation by the eventhos admin|
+
+**headers**
+
+| name | type | sample value | description |
+| :-- | :-- | :-- | :-- |
 | access-key | http header | **** | An access token related to the client|
 
 **Body**
