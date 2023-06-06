@@ -2,7 +2,9 @@
 
 Allow the clients to send a json as event that will trigger actions on other systems
 
-**Base Url** : `http://your-app-base-url.com`
+**Base Url** : `http://your-eventhos-api-base-url.com`
+
+- Request the right value to the eventhos administrator
 
 **Endpoint** : `/event/send`
 
