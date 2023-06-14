@@ -23,6 +23,8 @@ export SMTP_TLS_CIPHERS=SSLv3
 export SMTP_DEFAULT_RECIPIENT=changeme
 export TZ=America/Lima
 export HTTP_BODY_SIZE_LIMIT=50mb
+export SMTP_SUBJECT_MODE=dev
+
 ```
 
 
@@ -51,6 +53,7 @@ SMTP_TLS_CIPHERS=SSLv3
 SMTP_DEFAULT_RECIPIENT=changeme
 TZ=America/Lima
 HTTP_BODY_SIZE_LIMIT=50mb
+SMTP_SUBJECT_MODE=dev
 
 ```
 
