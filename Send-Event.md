@@ -36,9 +36,10 @@ Any valid json
 
 ```json
 {
-  "id": 123,
-  "jokeQuestion": "Why do submarines all run Linux?"
-  "JokeAnswer": "Because, you can’t open Windows under water."
+    "name": "Morpheush",
+    "job": "Leader",
+    "id": "199",
+    "createdAt": "2020-02-20T11:00:28.107Z"
 }
 ```
 
