@@ -13,26 +13,24 @@
 
 ## Endpoints
 
-### Management
+#### Event
+
+- [[Send Event|Send-Event]]
+
+#### Oauth2
+
+- [Create client token](https://github.com/usil/nodeboot-oauth2-starter/wiki/generateToken)
+- More oauth2 enpoints [here](https://github.com/usil/nodeboot-oauth2-starter/wiki)
 
 #### Create System
 
 - [[Rest API |CreateSystem]]
 - [[Technical |CreateSystemTechnical]]
 
-
 #### Get received events
 
 - [[Rest API |GetReceivedEvents]]
 - [[Technical |GetReceivedEventsTechnical]]
-
-### Event
-
-- [[Send Event|Send-Event]]
-
-### Oauth2
-
-- https://github.com/usil/nodeboot-oauth2-starter/wiki
 
 ## Queue Manager
 
