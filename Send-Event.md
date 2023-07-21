@@ -28,7 +28,7 @@ To perform the request, are required url params, headers and a body
 
 | name | type | sample value | description |
 | :-- | :-- | :-- | :-- |
-| access-key | http header | **** | An access token related to the client|
+| access-key | http header | **** | An access token related to the client. Check the /auth/token spec|
 
 **Body**
 
@@ -45,7 +45,7 @@ Any valid json
 
 ## Response
 
-This is a fast response because, the server launch the processing in the background (async) and instantly give us a success response. Error in this layer should be rare. After the processing you could check the status in the [Events Log UI](https://github.com/usil/eventhos-web/wiki/ViewEventsLogsGuide)
+This is a fast response because, the server launch the processing in the background (async) and instantly give us a success response. After the processing you could check the status in the [Events Log UI](https://github.com/usil/eventhos-web/wiki/ViewEventsLogsGuide). In case of error in the subscribe you should
 
 ```json
 {
@@ -58,20 +58,18 @@ This is a fast response because, the server launch the processing in the backgro
 
 | key | sample value | description    |
 | :--- | :-- | :-- |
-| code    | 200000 | code related to the received event  |
-| message | success | string as message related to the code |
+| code    | 200000 | code related to the reception of the event |
+| message | success | message related to the code |
 
 **Response codes**
 
 | code   | description                                                |
 | :------ | :---------------------------------------------------------- |
-| 20000  | event was received successfully                             |
-| 500000 | Not categorized error                                      |
-| 400020 | Event Id is not a number or event Contract is not an array |
-| 400011 | Client can not generate short live token                   |
+| 200000  | Event was received successfully                             |
+| 200310 | Success, but no contracts exists for this event            |
+| 401202 | Incorrect token |
+| 400201 | event-identifier is required |
 | 400011 | Client can not generate short live token                   |
 | 400024 | The event does not exist.                                  |
 | 400004 | Client or user not found                                   |
-| 400001 | Incorrect token                                            |
-| 200310 | success, but no contracts exists for this event            |
-| 200001 | option was created                                         |
+| 500000 | Not categorized error                                      |
