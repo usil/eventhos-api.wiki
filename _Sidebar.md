@@ -13,24 +13,36 @@
 
 ## Endpoints
 
-#### Event
+### Send event
 
 - [[Send Event|Send-Event]]
 
-#### Oauth2
+### Oauth2
 
-- [Create client token](https://github.com/usil/nodeboot-oauth2-starter/wiki/generateToken)
+- [Get token with client credential grant](https://github.com/usil/nodeboot-oauth2-starter/wiki/generateToken_client_credential)
 - More oauth2 enpoints [here](https://github.com/usil/nodeboot-oauth2-starter/wiki)
 
-#### Create System
+### For UI 
 
-- [[Rest API |CreateSystem]]
-- [[Technical |CreateSystemTechnical]]
+- get all events
+  - GET /event
+- create events
+  - POST /event
+- update events
+  - PUT /event
+- delete event
+  - DELETE /event
+- get all received events
+  - [[Rest API |GetReceivedEvents]]
+  - [[Technical |GetReceivedEventsTechnical]]
+- get details of received event 
+  - GET /event/received/:id
+- get details of executed contracts
+  - GET /received/execution-detail/:id
+- create system
+  - [[Rest API |CreateSystem]]
+  - [[Technical |CreateSystemTechnical]]
 
-#### Get received events
-
-- [[Rest API |GetReceivedEvents]]
-- [[Technical |GetReceivedEventsTechnical]]
 
 ## Queue Manager
 
@@ -43,4 +55,8 @@
 ## Ports
 
 - [[Ports]]
+
+## Contributions
+
+- [[Contributions]]
 
