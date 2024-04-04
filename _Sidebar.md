@@ -7,6 +7,10 @@
 - [[Developer Config|for-developers]]
 - [[Queue Config|queue-usage]]
 
+## Deployment
+
+- [[Docker|deployment_docker]]
+
 ## Usage
 
 - [[Usage]]
@@ -60,3 +64,6 @@
 
 - [[Contributions]]
 
+## CDN
+
+- [[CDN]]
